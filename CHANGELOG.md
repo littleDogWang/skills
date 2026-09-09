@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- RTC First Success now has a Quickstart-first workflow with CLI-managed `nextjs + video-call` setup, current-run evidence, and user-confirmed two-page bidirectional audio/video verification.
+
 ### Fixed
 
 - Claude plugin packaging now uses the root `.mcp.json` default location so the bundled `agora-docs-mcp` server is discovered at runtime.
@@ -24,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Agora CLI references now use the canonical `dl.agora.io` installer, the verified minimum is `0.2.1`, and region/config guidance is version-agnostic.
 - ConvoAI quickstart readiness now verifies the sample page and uses the documented npm fallback when pnpm lifecycle scripts are blocked.
 - ConvoAI quickstart setup now keeps env writes and startup commands explicit and standalone, avoiding opaque shell wrappers that obscure readiness evidence.
+- RTC routing now distinguishes new demo and First Success requests from explicit SDK questions and post-baseline feature work.
 
 ## [1.8.1] - 2026-06-26
 
